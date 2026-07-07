@@ -43,3 +43,8 @@ build.bat                # exe 빌드 (dist\)
 - `tools/os_type_scancode.py` — OS 스캔코드 키 입력(로그인용)
 - `postprocess.py` — 엑셀 후공정(카드사별 정렬·합계, 월조회 합치기+거래일 필터)
 - 계정 파일 형식은 `accounts.example.csv` 참고. **실제 `accounts.csv`는 커밋 금지(.gitignore).**
+
+## 부가 도구
+
+- `stock_voucher.py` — 해외주식 증권계좌 입출금내역 → 세무사랑 일반전표 업로드 엑셀 변환.
+  증권사 형식 자동인식 + 거래유형별 계정과목 매핑(규칙파일). 사용법은 `STOCK_VOUCHER.md` 참고.
